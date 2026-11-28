@@ -638,9 +638,7 @@ PS4["14.00"] = Object.assign({}, PS4["13.52"], {
 });
 
 PS4["14.02"] = Object.assign({}, PS4["14.00"], {
-  fw_status:
-    "state=14.02 webkit=inherited-from-14.00 (unmeasured, checked at runtime) " +
-    "kernel=matronics (apm-UAF, own kernel stage) payload=hen.bin|goldhen.bin",
+  alias_of: "14.00",
 });
 
 export function offsetsFor(uaString) {
